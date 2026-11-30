@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Trap (Adumuah Clifford) 👋
 
-<!--
-**Adumuah175/Adumuah175** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI • Machine Learning • AI Automation**
 
-Here are some ideas to get you started:
+I design and build end-to-end AI agents, automated workflow pipelines, and full-stack web applications—connecting LLMs, APIs, and messaging platforms to solve real operational bottlenecks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Projects
+
+1. **[SwiftPay Support Agent](https://github.com/Adumuah175/swiftpay-support-agent)**
+   * **Focus:** Fintech Customer Support & Human-in-the-Loop Escalation
+   * **Stack:** FastAPI, LangGraph, Groq (`llama-3.3-70b-versatile`), n8n, Telegram
+   * **Highlights:** Policy-grounded support query routing (`POST /support/query`), automated `If`-branching in n8n for overdue transaction reversals, structured escalation ticketing (`ESC-...`), and real-time Telegram specialist alerts.
+
+2. **[AuraSpa OmniChannel AI Suite](https://github.com/Adumuah175/aura-spa-ai-suite)**
+   * **Focus:** Omnichannel Booking & Operational Automation
+   * **Stack:** n8n, Telegram, Web Dashboard
+   * **Highlights:** End-to-end automated client booking, multi-channel notifications, and operational visibility.
+
+3. **[E-Commerce & Marketing Web Application](https://github.com/Adumuah175)**
+   * **Focus:** Full-Stack Customer Flows & Activity Tracking
+   * **Stack:** Full-Stack Web, Database Activity & Review Logging, Live Owner Dashboard
+   * **Highlights:** End-to-end user authentication, real-time customer review and activity tracking, and an operational owner dashboard.
+
+---
+
+### Core Toolkit
+* **AI & Orchestration:** n8n, LangGraph, Groq API, Google Gemini API, Prompt Engineering & RAG
+* **Languages & Backend:** Python, FastAPI, REST APIs, Webhooks, Git & GitHub
+* **Data & Foundations:** Data Science, Probability & Statistics, Human-Computer Interaction (HCI)
