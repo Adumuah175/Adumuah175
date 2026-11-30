@@ -1,4 +1,4 @@
-# Hi, I'm Trap (Adumuah Clifford) 👋
+# Hi, I'm Adumuah Clifford 👋
 
 **AI • Machine Learning • AI Automation**
 
