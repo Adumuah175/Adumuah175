@@ -18,7 +18,7 @@ I design and build end-to-end AI agents, automated workflow pipelines, and full-
    * **Stack:** n8n, Telegram, Web Dashboard
    * **Highlights:** End-to-end automated client booking, multi-channel notifications, and operational visibility.
 
-3. **[E-Commerce & Marketing Web Application](https://github.com/Adumuah175)**
+3. **[E-Commerce & Marketing Web Application](https://github.com/Adumuah175/adumuah-ecommerce-center)**
    * **Focus:** Full-Stack Customer Flows & Activity Tracking
    * **Stack:** Full-Stack Web, Database Activity & Review Logging, Live Owner Dashboard
    * **Highlights:** End-to-end user authentication, real-time customer review and activity tracking, and an operational owner dashboard.
