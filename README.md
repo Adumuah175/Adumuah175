@@ -1,31 +1,67 @@
 # Hi, I'm Adumuah Clifford 👋
 
-**AI • Machine Learning • AI Automation**
+**AI Automation & AI Agent Developer** | n8n • Python • RAG Workflows • APIs & CRM Integrations
 
-I design and build end-to-end AI agents, automated workflow pipelines, and full-stack web applications—connecting LLMs, APIs, and messaging platforms to solve real operational bottlenecks.
+I build practical AI agents and end-to-end workflow automations that connect Large Language Models with everyday tools, APIs, and databases. Currently studying Data Science & Analytics at **Ghana Communication Technology University (GCTU)**, I focus on turning repetitive manual bottlenecks—like lead routing, support triage, fraud verification, order confirmation, and document Q&A—into reliable, working systems.
 
----
-
-### Featured Projects
-
-1. **[SwiftPay Support Agent](https://github.com/Adumuah175/swiftpay-support-agent)**
-   * **Focus:** Fintech Customer Support & Human-in-the-Loop Escalation
-   * **Stack:** FastAPI, LangGraph, Groq (`llama-3.3-70b-versatile`), n8n, Telegram
-   * **Highlights:** Policy-grounded support query routing (`POST /support/query`), automated `If`-branching in n8n for overdue transaction reversals, structured escalation ticketing (`ESC-...`), and real-time Telegram specialist alerts.
-
-2. **[AuraSpa OmniChannel AI Suite](https://github.com/Adumuah175/aura-spa-ai-suite)**
-   * **Focus:** Omnichannel Booking & Operational Automation
-   * **Stack:** n8n, Telegram, Web Dashboard
-   * **Highlights:** End-to-end automated client booking, multi-channel notifications, and operational visibility.
-
-3. **[E-Commerce & Marketing Web Application](https://github.com/Adumuah175/adumuah-ecommerce-center)**
-   * **Focus:** Full-Stack Customer Flows & Activity Tracking
-   * **Stack:** Full-Stack Web, Database Activity & Review Logging, Live Owner Dashboard
-   * **Highlights:** End-to-end user authentication, real-time customer review and activity tracking, and an operational owner dashboard.
+- 📧 **Email:** [clifford.adumuah@gmail.com](mailto:clifford.adumuah@gmail.com)
+- 💼 **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/adumuah-clifford-ai-automation-ai-agent/)
+- 💻 **Focus:** AI Agent Engineering, Workflow Automation, RAG Pipelines, CRM & API Integrations
 
 ---
 
-### Core Toolkit
-* **AI & Orchestration:** n8n, LangGraph, Groq API, Google Gemini API, Prompt Engineering & RAG
-* **Languages & Backend:** Python, FastAPI, REST APIs, Webhooks, Git & GitHub
-* **Data & Foundations:** Data Science, Probability & Statistics, Human-Computer Interaction (HCI)
+## 🛠️ Core Technical Stack
+
+- **AI Agents & Orchestration:** n8n (self-hosted & cloud workflows), Python, Hugging Face AI Agents, LLM APIs (Google Gemini, Groq)
+- **RAG & Data Layer:** Retrieval-Augmented Generation (RAG) pipelines, Supabase, PostgreSQL / SQL, Vector Storage
+- **Integrations & Automation:** REST APIs, Webhooks, HubSpot CRM, Telegram Bot API, automated email & OTP notifications
+- **Tools & Platforms:** Git, GitHub, VS Code, Anaconda / Jupyter Notebook
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Fraud Sentinel
+Automated fraud detection and 60-second expiring OTP verification workflow built in n8n, powered by Hugging Face inference APIs and automated email notifications.
+- **Stack:** n8n, Hugging Face APIs, Automated Email / OTP Logic
+
+### 2. SwiftPay Support Agent Router
+Fintech and digital wallet support routing workflow in n8n with automated Telegram alerts and multi-route triage logic.
+- **Stack:** n8n, Telegram Bot API, Webhook Routing
+
+### 3. [Logos AI](https://logos-ai-seven-hazel.vercel.app/)
+Integrated RAG pipeline using Supabase vector storage and Google Gemini embeddings, paired with HubSpot CRM integration and a custom HTML front end.
+- **Live Demo:** [logos-ai-seven-hazel.vercel.app](https://logos-ai-seven-hazel.vercel.app/)
+- **Stack:** n8n, Google Gemini Embeddings, Supabase Vector Storage, HubSpot CRM, HTML
+
+### 4. AuraSpa AI Suite (`aura-spa-ai-suite`)
+Omnichannel booking and AI agent workflow with a custom web interface, automated confirmations, and Telegram integration.
+- **Stack:** n8n, Custom HTML Interface, Telegram Bot API
+
+### 5. [Adumuah E-Commerce Center](https://adumuah-ecommerce-center.vercel.app/) (`adumuah-ecommerce-center`)
+End-to-end e-commerce order and confirmation automation system backed by Supabase SQL tables and automated order alerts.
+- **Live Demo:** [adumuah-ecommerce-center.vercel.app](https://adumuah-ecommerce-center.vercel.app/)
+- **Stack:** n8n, Supabase SQL, Automated Alerts
+
+---
+
+## 🎓 Certifications
+
+### Hugging Face AI Agents Course — Unit 4 (GAIA Benchmark)
+Completed the Hugging Face AI Agents Course and passed the final GAIA benchmark evaluation.
+
+<img src="image.webp" alt="Hugging Face AI Agents Course Certificate" width="520"/>
+
+### n8n Academy — Workflow Automation Certifications (3 Completed)
+Earned three workflow automation certifications upon completing the n8n Academy curriculum.
+
+- 📄 [n8n N8N101 Certificate](n8n%20N8N101%20Certificate%20_%20n8n.pdf)
+- 📄 [n8n N8N102 Certificate](n8n%20N8N102%20Certificate%20_%20n8n.pdf)
+- 📄 [n8n N8N103 Certificate](n8n%20N8N103%20Certificate%20_%20n8n.pdf)
+
+---
+
+## 📫 Let's Connect
+
+Open to entry- and mid-level **remote AI Automation and AI Agent Developer/Engineer** roles.  
+Feel free to reach out at **clifford.adumuah@gmail.com** or connect on [LinkedIn](https://www.linkedin.com/in/adumuah-clifford-ai-automation-ai-agent/).
