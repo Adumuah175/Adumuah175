@@ -21,14 +21,14 @@ I build practical AI agents and end-to-end workflow automations that connect Lar
 
 ## 🚀 Featured Projects
 
-### 1. [Fraud Sentinel](https://github.com/Adumuah175/YOUR_FRAUD_SENTINEL_REPO)
+### 1. [Fraud Sentinel](https://github.com/Adumuah175/Merged-Fraud-Sentinel-Ring-Investigator)
 Automated fraud detection and 60-second expiring OTP verification workflow built in n8n, powered by Hugging Face inference APIs and automated email notifications.
-- **Repository:** [View Code & Architecture](https://github.com/Adumuah175/YOUR_FRAUD_SENTINEL_REPO)
+- **Repository:** [Merged-Fraud-Sentinel-Ring-Investigator](https://github.com/Adumuah175/Merged-Fraud-Sentinel-Ring-Investigator)
 - **Stack:** n8n, Hugging Face APIs, Automated Email / OTP Logic
 
-### 2. [SwiftPay Support Agent Router](https://github.com/Adumuah175/YOUR_SWIFTPAY_REPO)
+### 2. [SwiftPay Support Agent Router](https://github.com/Adumuah175/swiftpay-support-agent)
 Fintech and digital wallet support routing workflow in n8n with automated Telegram alerts and multi-route triage logic.
-- **Repository:** [View Code & Architecture](https://github.com/Adumuah175/YOUR_SWIFTPAY_REPO)
+- **Repository:** [swiftpay-support-agent](https://github.com/Adumuah175/swiftpay-support-agent)
 - **Stack:** n8n, Telegram Bot API, Webhook Routing
 
 ### 3. [Logos AI](https://logos-ai-seven-hazel.vercel.app/)
@@ -36,15 +36,17 @@ Integrated RAG pipeline using Supabase vector storage and Google Gemini embeddin
 - **Live Demo:** [logos-ai-seven-hazel.vercel.app](https://logos-ai-seven-hazel.vercel.app/)
 - **Stack:** n8n, Google Gemini Embeddings, Supabase Vector Storage, HubSpot CRM, HTML
 
-### 4. [AuraSpa AI Suite](https://github.com/Adumuah175/aura-spa-ai-suite) (`aura-spa-ai-suite`)
+### 4. [AuraSpa AI Suite (`smolagents-multi-tool-agent`)](https://github.com/Adumuah175/smolagents-multi-tool-agent)
 Omnichannel booking and AI agent workflow with a custom web interface, automated confirmations, and Telegram integration.
-- **Repository:** [View Code & Architecture](https://github.com/Adumuah175/aura-spa-ai-suite)
-- **Stack:** n8n, Custom HTML Interface, Telegram Bot API
+- **Repository:** [smolagents-multi-tool-agent](https://github.com/Adumuah175/smolagents-multi-tool-agent)
+- **Stack:** n8n, smolagents, Custom HTML Interface, Telegram Bot API
 
 ### 5. [Adumuah E-Commerce Center](https://adumuah-ecommerce-center.vercel.app/) (`adumuah-ecommerce-center`)
 End-to-end e-commerce order and confirmation automation system backed by Supabase SQL tables and automated order alerts.
 - **Live Demo:** [adumuah-ecommerce-center.vercel.app](https://adumuah-ecommerce-center.vercel.app/)
 - **Stack:** n8n, Supabase SQL, Automated Alerts
+
+---
 
 ## 🎓 Certifications
 
