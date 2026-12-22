@@ -47,22 +47,22 @@ End-to-end e-commerce order and confirmation automation system backed by Supabas
 - **Stack:** n8n, Supabase SQL, Automated Alerts
 
 ---
-
 ## 🎓 Certifications
 
-### Hugging Face AI Agents Course — Unit 4 (GAIA Benchmark)
-Completed the Hugging Face AI Agents Course and passed the final GAIA benchmark evaluation.
+### n8n Academy — Workflow Automation Certifications (3 Completed)
+Earned three workflow automation certifications upon completing the n8n Academy curriculum[cite: 5].
+- 📄 [n8n N8N101 Certificate](n8n%20N8N101%20Certificate%20_%20n8n.pdf)[cite: 5]
+- 📄 [n8n N8N102 Certificate](n8n%20N8N102%20Certificate%20_%20n8n.pdf)[cite: 5]
+- 📄 [n8n N8N103 Certificate](n8n%20N8N103%20Certificate%20_%20n8n.pdf)[cite: 5]
 
+### Hugging Face AI Agents Course — Unit 4 (GAIA Benchmark)
+Completed the Hugging Face AI Agents Course and passed the final GAIA benchmark evaluation[cite: 5].
 <img src="image.webp" alt="Hugging Face AI Agents Course Certificate" width="520"/>
 
-### n8n Academy — Workflow Automation Certifications (3 Completed)
-Earned three workflow automation certifications upon completing the n8n Academy curriculum.
+### AWS — Foundations of Prompt Engineering
+Completed foundational prompt engineering training with Amazon Web Services.
+- 📄 [AWS Foundations of Prompt Engineering PDF](Hugging%20Face.pdf)
 
-- 📄 [n8n N8N101 Certificate](n8n%20N8N101%20Certificate%20_%20n8n.pdf)
-- 📄 [n8n N8N102 Certificate](n8n%20N8N102%20Certificate%20_%20n8n.pdf)
-- 📄 [n8n N8N103 Certificate](n8n%20N8N103%20Certificate%20_%20n8n.pdf)
-
----
 
 ## 📫 Let's Connect
 
