@@ -57,11 +57,11 @@ Earned three workflow automation certifications upon completing the n8n Academy 
 
 ### Hugging Face AI Agents Course — Unit 4 (GAIA Benchmark)
 Completed the Hugging Face AI Agents Course and passed the final GAIA benchmark evaluation[cite: 5].
-<img src="image.webp" alt="Hugging Face AI Agents Course Certificate" width="520"/>
+<img src="image.webp" alt="Hugging Face AI Agents Course Certificate" width="520"/>[cite: 5]
 
 ### AWS — Foundations of Prompt Engineering
-Completed foundational prompt engineering training with Amazon Web Services.
-- 📄 [AWS Foundations of Prompt Engineering PDF](Hugging%20Face.pdf)
+Completed foundational prompt engineering training with Amazon Web Services (December 22, 2026).
+- 📄 [AWS Foundations of Prompt Engineering Certificate](AWS-Foundations-of-Prompt-Engineering.pdf)[cite: 6]
 
 
 ## 📫 Let's Connect
